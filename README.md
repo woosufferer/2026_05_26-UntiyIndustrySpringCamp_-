@@ -126,7 +126,8 @@ Unity Editor를 직접 사용하지 않더라도 웹 환경에서 3D 모델을 �
 
 프로그래밍 경험이 없는 사용자도 비교적 빠르게 3D 프로토타입을 제작할 수 있도록 설계되었다.
 
-[사진 위치]
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/bddf1b9e-a026-4d1d-ab23-95c91432698e" />
+
 
 Unity Studio는 다음과 같은 작업에 활용할 수 있다.
 
@@ -148,7 +149,8 @@ Unity Studio는 다음과 같은 작업에 활용할 수 있다.
 
 코드를 직접 작성하는 대신 블록 형태의 Logic을 연결하여 오브젝트의 동작과 상호작용을 구성할 수 있다.
 
-[사진 위치]
+<img width="485" height="240" alt="image" src="https://github.com/user-attachments/assets/960b1373-502b-45ce-a4f8-78acc79db052" />
+
 
 ### 6.2 GameObject 편집
 

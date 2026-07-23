@@ -176,13 +176,15 @@ Scene에 배치된 GameObject의 위치, 회전, 크기 및 계층 구조 등을
 
 Unity AI를 활용하면 명령어를 통해 UI를 생성하거나, Figma에서 제작한 UI 디자인을 Unity 환경으로 가져오는 작업도 수행할 수 있다.
 
-[사진 위치]
+<img width="428" height="240" alt="image" src="https://github.com/user-attachments/assets/ee1d45dd-19ba-474b-830c-76a8659541d2" />
+
 
 ### 6.7 Animation
 
 Scene에 배치된 3D 모델과 GameObject를 이용하여 간단한 애니메이션을 제작할 수 있다.
 
-[사진 위치]
+<img width="437" height="243" alt="image" src="https://github.com/user-attachments/assets/8fcb778b-de62-40a6-ac9f-300b8655cd5d" />
+
 
 ### 6.8 AI 기능
 
@@ -221,7 +223,8 @@ Unity AI를 활용하면 다음과 같은 작업을 지원받을 수 있다.
 * 디버깅
 * 버전 관리
 
-[사진 위치]
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/442d49d4-cf63-40e3-bf4a-61e783b168c9" />
+
 
 Unity AI의 목적은 개발자를 완전히 대체하는 것이 아니라 반복적인 작업을 줄이고 개발자가 원하는 결과를 더욱 빠르게 제작할 수 있도록 지원하는 것이다.
 
@@ -237,7 +240,8 @@ Codex, Claude Code, Gemini 및 Cursor와 같은 AI 클라이언트는 Unity Edit
 
 AI 클라이언트와 Unity Editor 사이에 MCP Server가 위치하며, AI가 요청한 명령을 Unity Editor에서 실행할 수 있도록 중간 연결 계층 역할을 수행한다.
 
-[사진 위치]
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/fbd938a8-62d6-4358-acd2-ab033e75ce7f" />
+
 
 ### 8.2 MCP 연동 구조
 
@@ -272,7 +276,8 @@ MCP Server를 활용하면 AI에게 자연어 명령을 입력하여 다음과 �
 
 Unity AI Assistant는 작업 목적에 따라 세 가지 모드로 구분된다.
 
-[사진 위치]
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/176f097e-aba4-4ebf-b4b8-936d7d36c078" />
+
 
 ### 9.1 Ask Mode
 
@@ -331,7 +336,8 @@ Unity AI는 특정 제작 작업을 수행하기 위한 다양한 Skill을 제�
 
 세미나에서는 간단한 레이싱 게임 맵을 제작하기 위해 명령 프롬프트를 입력하고 Scene을 생성하는 과정이 소개되었다.
 
-[사진 위치]
+<img width="545" height="247" alt="image" src="https://github.com/user-attachments/assets/763c65e7-5f58-4c61-94aa-c2f46578919b" />
+
 
 ### 10.2 UI Toolkit
 
@@ -339,13 +345,15 @@ Unity AI는 특정 제작 작업을 수행하기 위한 다양한 Skill을 제�
 
 Figma에서 제작된 UI를 AI를 활용하여 Unity Editor로 가져오는 활용 사례가 소개되었다.
 
-[사진 위치]
+<img width="402" height="234" alt="image" src="https://github.com/user-attachments/assets/b4c30981-a544-42fa-a025-d18b6991b032" />
+
 
 ### 10.3 Sound
 
 사용자가 원하는 효과음이나 배경음악에 대한 내용을 프롬프트로 입력하면 Sound 및 BGM 제작을 지원한다.
 
-[사진 위치]
+<img width="398" height="222" alt="image" src="https://github.com/user-attachments/assets/f1801d1f-0494-4493-abd3-4e7c3a92b2f0" />
+
 
 ### 10.4 Animation
 
@@ -353,7 +361,8 @@ Figma에서 제작된 UI를 AI를 활용하여 Unity Editor로 가져오는 활�
 
 영상 데이터를 레퍼런스로 활용하여 영상 속 움직임을 기반으로 애니메이션을 제작하는 방식도 소개되었다.
 
-[사진 위치]
+<img width="400" height="221" alt="image" src="https://github.com/user-attachments/assets/75ce567b-a5df-4aca-9c93-c4ac0d9617ba" />
+
 
 ### 10.5 기타 AI Skills
 
@@ -380,7 +389,8 @@ Unity AI를 차량 시뮬레이션 기능과 융합하여 사용자의 명령에
 * 인포테인먼트 시스템 제어
 * 차량 내부 기능 실행
 
-[사진 위치]
+<img width="348" height="209" alt="image" src="https://github.com/user-attachments/assets/2c71f2d0-8044-48ab-913f-cfa187d85ece" />
+
 
 이 사례는 Unity 기반 차량 시뮬레이션과 AI 명령 인식 기능을 결합한 형태이다.
 
@@ -388,7 +398,8 @@ Unity AI를 차량 시뮬레이션 기능과 융합하여 사용자의 명령에
 
 공학 해석 결과를 AI가 추론하고, 해당 결과를 Unity 환경에서 시각화하는 사례이다.
 
-[사진 위치]
+<img width="400" height="252" alt="image" src="https://github.com/user-attachments/assets/803a4ee6-b415-494b-9229-5644fff87c3d" />
+
 
 AI가 기존 시뮬레이션 결과와 데이터를 분석하고 Unity가 결과를 실시간 3D 화면으로 표현하는 구조로 활용할 수 있다.
 
@@ -407,7 +418,8 @@ AI가 기존 시뮬레이션 결과와 데이터를 분석하고 Unity가 결과
 
 Unity 프로젝트에서 딥러닝 모델을 실행하는 방식은 크게 Cloud Inference와 On-Device Inference로 구분할 수 있다.
 
-[사진 위치]
+<img width="805" height="412" alt="image" src="https://github.com/user-attachments/assets/6bd24a6a-b38e-4db2-ab51-dcde71294ab4" />
+
 
 ---
 
@@ -471,7 +483,8 @@ Sentis는 Unity 환경에 최적화된 온디바이스 AI 추론 패키지이다
 
 ONNX 형식의 AI 모델을 Unity 프로젝트 내부에서 직접 실행할 수 있도록 지원한다.
 
-[사진 위치]
+<img width="687" height="456" alt="image" src="https://github.com/user-attachments/assets/023b0ac6-a517-46f5-a303-087e085d9b5c" />
+
 
 Unity 프로젝트와의 통합을 중심으로 설계되었기 때문에 별도의 외부 서버 없이 AI 모델을 실행해야 하는 경우 활용할 수 있다.
 
@@ -512,7 +525,8 @@ Unity Sentis와 Edge 기반 AI 모델을 활용하면 사용자 기기 내부에
 * 포즈 추정
 * 이미지 세그멘테이션
 
-[사진 위치]
+<img width="507" height="286" alt="image" src="https://github.com/user-attachments/assets/9e1388fd-ee30-4d5e-b6cb-84148443db41" />
+
 
 ### 16.2 객체 감지
 
@@ -528,7 +542,8 @@ Unity Sentis와 Edge 기반 AI 모델을 활용하면 사용자 기기 내부에
 
 작업자의 자세 분석, 안전 동작 확인 및 XR 훈련 평가 등에 활용할 수 있다.
 
-[사진 위치]
+<img width="516" height="277" alt="image" src="https://github.com/user-attachments/assets/3567b21d-d855-4b3f-bec9-cac585ee21f8" />
+
 
 ### 16.4 이미지 세그멘테이션
 
@@ -536,7 +551,8 @@ Unity Sentis와 Edge 기반 AI 모델을 활용하면 사용자 기기 내부에
 
 산업 현장 영상에서 설비, 바닥, 작업자 및 위험 영역 등을 분리하는 데 활용할 수 있다.
 
-[사진 위치]
+<img width="481" height="269" alt="image" src="https://github.com/user-attachments/assets/9367a216-db82-4612-b01a-3c1619e7bb98" />
+
 
 ### 16.5 Unity Sentis Samples
 
@@ -548,7 +564,8 @@ Unity Sentis 공식 Sample을 통해 다음과 같은 AI 기능의 적용 사례
 * 세그멘테이션
 * 기기 내부 AI 모델 실행
 
-[사진 위치]
+<img width="408" height="287" alt="image" src="https://github.com/user-attachments/assets/90cf8dea-4a8d-4353-9374-9a627cb6f55b" />
+
 
 ---
 
